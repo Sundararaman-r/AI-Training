@@ -1,0 +1,192 @@
+[
+  {
+    "id": "gpt-4o",
+    "name": "GPT-4o",
+    "provider": "OpenAI",
+    "license": "Proprietary",
+    "open_source": false,
+    "release_date": "2024-05-13",
+    "context_window": 128000,
+    "max_output_tokens": 16384,
+    "modalities": ["text", "image", "audio"],
+    "input_cost_per_1m": 2.5,
+    "output_cost_per_1m": 10.0,
+    "strengths": ["reasoning", "multimodal", "general", "coding", "function-calling"],
+    "task_scores": {
+      "chat": 9, "coding": 9, "reasoning": 9, "summarization": 9,
+      "extraction": 9, "rag": 9, "translation": 9, "vision": 9, "agents": 9
+    },
+    "notes": "Strong all-round flagship with native multimodal input and fast latency."
+  },
+  {
+    "id": "gpt-4o-mini",
+    "name": "GPT-4o mini",
+    "provider": "OpenAI",
+    "license": "Proprietary",
+    "open_source": false,
+    "release_date": "2024-07-18",
+    "context_window": 128000,
+    "max_output_tokens": 16384,
+    "modalities": ["text", "image"],
+    "input_cost_per_1m": 0.15,
+    "output_cost_per_1m": 0.6,
+    "strengths": ["cost-effective", "chat", "extraction", "high-volume"],
+    "task_scores": {
+      "chat": 8, "coding": 7, "reasoning": 7, "summarization": 8,
+      "extraction": 8, "rag": 8, "translation": 8, "vision": 7, "agents": 7
+    },
+    "notes": "Cheapest capable OpenAI model; great default for high-volume, cost-sensitive workloads."
+  },
+  {
+    "id": "o3",
+    "name": "o3",
+    "provider": "OpenAI",
+    "license": "Proprietary",
+    "open_source": false,
+    "release_date": "2025-04-16",
+    "context_window": 200000,
+    "max_output_tokens": 100000,
+    "modalities": ["text", "image"],
+    "input_cost_per_1m": 10.0,
+    "output_cost_per_1m": 40.0,
+    "strengths": ["deep-reasoning", "math", "science", "planning", "agents"],
+    "task_scores": {
+      "chat": 8, "coding": 9, "reasoning": 10, "summarization": 8,
+      "extraction": 8, "rag": 8, "translation": 8, "vision": 8, "agents": 9
+    },
+    "notes": "Reasoning-optimized model for hard multi-step problems; higher latency and cost."
+  },
+  {
+    "id": "claude-3-5-sonnet",
+    "name": "Claude 3.5 Sonnet",
+    "provider": "Anthropic",
+    "license": "Proprietary",
+    "open_source": false,
+    "release_date": "2024-10-22",
+    "context_window": 200000,
+    "max_output_tokens": 8192,
+    "modalities": ["text", "image"],
+    "input_cost_per_1m": 3.0,
+    "output_cost_per_1m": 15.0,
+    "strengths": ["coding", "reasoning", "long-context", "writing", "agents"],
+    "task_scores": {
+      "chat": 9, "coding": 10, "reasoning": 9, "summarization": 9,
+      "extraction": 9, "rag": 9, "translation": 8, "vision": 8, "agents": 9
+    },
+    "notes": "Excellent at coding and structured reasoning with a large context window."
+  },
+  {
+    "id": "claude-3-haiku",
+    "name": "Claude 3 Haiku",
+    "provider": "Anthropic",
+    "license": "Proprietary",
+    "open_source": false,
+    "release_date": "2024-03-13",
+    "context_window": 200000,
+    "max_output_tokens": 4096,
+    "modalities": ["text", "image"],
+    "input_cost_per_1m": 0.25,
+    "output_cost_per_1m": 1.25,
+    "strengths": ["cost-effective", "low-latency", "chat", "extraction"],
+    "task_scores": {
+      "chat": 7, "coding": 6, "reasoning": 6, "summarization": 8,
+      "extraction": 8, "rag": 8, "translation": 7, "vision": 7, "agents": 6
+    },
+    "notes": "Fast, inexpensive model for lightweight tasks and high throughput."
+  },
+  {
+    "id": "gemini-1-5-pro",
+    "name": "Gemini 1.5 Pro",
+    "provider": "Google",
+    "license": "Proprietary",
+    "open_source": false,
+    "release_date": "2024-05-14",
+    "context_window": 2000000,
+    "max_output_tokens": 8192,
+    "modalities": ["text", "image", "audio", "video"],
+    "input_cost_per_1m": 1.25,
+    "output_cost_per_1m": 5.0,
+    "strengths": ["long-context", "multimodal", "summarization", "rag"],
+    "task_scores": {
+      "chat": 8, "coding": 8, "reasoning": 8, "summarization": 9,
+      "extraction": 8, "rag": 9, "translation": 8, "vision": 9, "agents": 8
+    },
+    "notes": "Huge 2M-token context; strong for long-document and video understanding."
+  },
+  {
+    "id": "llama-3-1-70b",
+    "name": "Llama 3.1 70B Instruct",
+    "provider": "Meta",
+    "license": "Llama 3.1 Community",
+    "open_source": true,
+    "release_date": "2024-07-23",
+    "context_window": 128000,
+    "max_output_tokens": 4096,
+    "modalities": ["text"],
+    "input_cost_per_1m": 0.6,
+    "output_cost_per_1m": 0.6,
+    "strengths": ["open-source", "self-hostable", "reasoning", "coding"],
+    "task_scores": {
+      "chat": 8, "coding": 8, "reasoning": 8, "summarization": 8,
+      "extraction": 8, "rag": 8, "translation": 8, "vision": 0, "agents": 7
+    },
+    "notes": "Strong open-weight model; self-hostable, good price/performance via inference providers."
+  },
+  {
+    "id": "llama-3-2-3b",
+    "name": "Llama 3.2 3B Instruct",
+    "provider": "Meta",
+    "license": "Llama 3.2 Community",
+    "open_source": true,
+    "release_date": "2024-09-25",
+    "context_window": 128000,
+    "max_output_tokens": 4096,
+    "modalities": ["text"],
+    "input_cost_per_1m": 0.06,
+    "output_cost_per_1m": 0.06,
+    "strengths": ["open-source", "edge", "low-latency", "cost-effective"],
+    "task_scores": {
+      "chat": 6, "coding": 5, "reasoning": 5, "summarization": 7,
+      "extraction": 7, "rag": 7, "translation": 6, "vision": 0, "agents": 4
+    },
+    "notes": "Tiny open model suitable for edge/on-device and cheap high-volume tasks."
+  },
+  {
+    "id": "mistral-large-2",
+    "name": "Mistral Large 2",
+    "provider": "Mistral AI",
+    "license": "Mistral Research / Commercial",
+    "open_source": true,
+    "release_date": "2024-07-24",
+    "context_window": 128000,
+    "max_output_tokens": 4096,
+    "modalities": ["text"],
+    "input_cost_per_1m": 2.0,
+    "output_cost_per_1m": 6.0,
+    "strengths": ["coding", "reasoning", "multilingual", "function-calling"],
+    "task_scores": {
+      "chat": 8, "coding": 8, "reasoning": 8, "summarization": 8,
+      "extraction": 8, "rag": 8, "translation": 9, "vision": 0, "agents": 8
+    },
+    "notes": "Capable open-weight model with strong multilingual and coding performance."
+  },
+  {
+    "id": "qwen-2-5-72b",
+    "name": "Qwen2.5 72B Instruct",
+    "provider": "Alibaba",
+    "license": "Qwen (Apache-2.0 for most sizes)",
+    "open_source": true,
+    "release_date": "2024-09-19",
+    "context_window": 131072,
+    "max_output_tokens": 8192,
+    "modalities": ["text"],
+    "input_cost_per_1m": 0.4,
+    "output_cost_per_1m": 0.4,
+    "strengths": ["open-source", "coding", "math", "multilingual"],
+    "task_scores": {
+      "chat": 8, "coding": 9, "reasoning": 8, "summarization": 8,
+      "extraction": 8, "rag": 8, "translation": 9, "vision": 0, "agents": 7
+    },
+    "notes": "Top-tier open-weight model, especially strong at coding and math."
+  }
+]

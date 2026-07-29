@@ -1,0 +1,122 @@
+[
+  {
+    "id": "langchain",
+    "name": "LangChain",
+    "category": "orchestration",
+    "description": "Framework for composing LLM apps: chains, agents, tool calling, and integrations.",
+    "use_cases": ["rag", "agents", "orchestration", "prototyping"],
+    "language": ["python", "javascript"],
+    "license": "MIT",
+    "url": "https://python.langchain.com"
+  },
+  {
+    "id": "llamaindex",
+    "name": "LlamaIndex",
+    "category": "rag",
+    "description": "Data framework for connecting LLMs to your data with indexing and retrieval.",
+    "use_cases": ["rag", "indexing", "retrieval", "knowledge-base"],
+    "language": ["python", "javascript"],
+    "license": "MIT",
+    "url": "https://www.llamaindex.ai"
+  },
+  {
+    "id": "chroma",
+    "name": "Chroma",
+    "category": "vector-db",
+    "description": "Open-source embedding database for storing and querying vectors.",
+    "use_cases": ["rag", "vector-search", "semantic-search"],
+    "language": ["python", "javascript"],
+    "license": "Apache-2.0",
+    "url": "https://www.trychroma.com"
+  },
+  {
+    "id": "faiss",
+    "name": "FAISS",
+    "category": "vector-db",
+    "description": "Library for efficient similarity search of dense vectors at scale.",
+    "use_cases": ["vector-search", "rag", "high-performance"],
+    "language": ["python", "c++"],
+    "license": "MIT",
+    "url": "https://faiss.ai"
+  },
+  {
+    "id": "pinecone",
+    "name": "Pinecone",
+    "category": "vector-db",
+    "description": "Managed vector database for production semantic search and RAG.",
+    "use_cases": ["rag", "vector-search", "production", "managed"],
+    "language": ["python", "javascript"],
+    "license": "Proprietary (SaaS)",
+    "url": "https://www.pinecone.io"
+  },
+  {
+    "id": "sentence-transformers",
+    "name": "Sentence Transformers",
+    "category": "embeddings",
+    "description": "Library of pretrained models to produce text/image embeddings locally.",
+    "use_cases": ["embeddings", "semantic-search", "rag", "offline"],
+    "language": ["python"],
+    "license": "Apache-2.0",
+    "url": "https://www.sbert.net"
+  },
+  {
+    "id": "ollama",
+    "name": "Ollama",
+    "category": "inference",
+    "description": "Run open-source LLMs locally with a simple API and model library.",
+    "use_cases": ["local-inference", "offline", "privacy", "prototyping"],
+    "language": ["cli", "python", "javascript"],
+    "license": "MIT",
+    "url": "https://ollama.com"
+  },
+  {
+    "id": "vllm",
+    "name": "vLLM",
+    "category": "inference",
+    "description": "High-throughput, memory-efficient inference and serving engine for LLMs.",
+    "use_cases": ["self-hosting", "high-throughput", "production", "gpu"],
+    "language": ["python"],
+    "license": "Apache-2.0",
+    "url": "https://docs.vllm.ai"
+  },
+  {
+    "id": "dspy",
+    "name": "DSPy",
+    "category": "prompt-optimization",
+    "description": "Framework for programming and automatically optimizing LLM prompts/pipelines.",
+    "use_cases": ["prompt-optimization", "evaluation", "pipelines"],
+    "language": ["python"],
+    "license": "MIT",
+    "url": "https://dspy.ai"
+  },
+  {
+    "id": "ragas",
+    "name": "Ragas",
+    "category": "evaluation",
+    "description": "Evaluation framework for RAG pipelines (faithfulness, relevancy, etc.).",
+    "use_cases": ["evaluation", "rag", "testing", "quality"],
+    "language": ["python"],
+    "license": "Apache-2.0",
+    "url": "https://docs.ragas.io"
+  },
+  {
+    "id": "langfuse",
+    "name": "Langfuse",
+    "category": "observability",
+    "description": "Open-source LLM observability, tracing, prompt management, and evals.",
+    "use_cases": ["observability", "tracing", "prompt-management", "evaluation"],
+    "language": ["python", "javascript"],
+    "license": "MIT / EE",
+    "url": "https://langfuse.com"
+  },
+  {
+    "id": "guardrails",
+    "name": "Guardrails AI",
+    "category": "safety",
+    "description": "Add structure, type, and quality guarantees / validation to LLM outputs.",
+    "use_cases": ["validation", "safety", "structured-output", "guardrails"],
+    "language": ["python"],
+    "license": "Apache-2.0",
+    "url": "https://www.guardrailsai.com"
+  }
+]
